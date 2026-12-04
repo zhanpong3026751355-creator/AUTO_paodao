@@ -1,0 +1,49 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- 构建产物（PyInstaller） ----------
+build/
+dist/
+*.manifest
+
+# ---------- 运行时产物 ----------
+__runtime__/
+*.log
+.auto_flow_play_mode_seen.flag
+*.tmp
+*.tmp.*
+
+# ---------- 本地私有配置 / 凭据 ----------
+accounts.txt
+accounts.local.txt
+.env
+.env.*
+!.env.example
+config.local.json
+
+# ---------- 第三方二进制（体积大且与源码无关） ----------
+ghub/
+
+# ---------- 操作系统 / 编辑器 ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+*.swp
+*.swo
