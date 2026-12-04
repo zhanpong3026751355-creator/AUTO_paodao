@@ -24,10 +24,12 @@ dist/
 
 # ---------- 运行时产物 ----------
 __runtime__/
+runtime_data/
 *.log
 .auto_flow_play_mode_seen.flag
 *.tmp
 *.tmp.*
+.screenshots/
 
 # ---------- 本地私有配置 / 凭据 ----------
 accounts.txt
